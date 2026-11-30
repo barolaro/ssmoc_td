@@ -1275,5 +1275,87 @@
       "Revise y reclasifique las OC Por Informar antes del envío a MINSAL."
     ],
     "revision_pendiente": true
+  },
+  {
+    "year": 2026,
+    "establecimiento_id": "felix_bulnes",
+    "establecimiento_nombre": "Hospital Dr. Félix Bulnes Cerda",
+    "reporte_id": "R3",
+    "periodo": "Jul–Sep 2026",
+    "periodo_label": "3° Reporte",
+    "nivel_riesgo": "rojo",
+    "pct_2026": 19.64,
+    "pct_2025": 22.58,
+    "pct_per": 19.64,
+    "monto_td": 2455626435,
+    "n_proc": 255,
+    "causas_sel": [
+      "Proveedor único / exclusividad",
+      "Continuidad de servicios en ejecución",
+      "Derechos de propiedad intelectual (software/licencias)",
+      "Otra causal — especificar en observaciones"
+    ],
+    "causas_desc": "Durante el período comprendido entre julio y septiembre de 2026, el Trato Directo representó un 19, 64 % del gasto total asociado a procedimientos de contratación, porcentaje inferior al 22, 86 % registrado durante abril-junio de 2026. Esto representa una disminución de 3, 22 puntos porcentuales respecto del trimestre anterior. Durante el período se registraron 255 órdenes de compra por un monto total de $2. 455. 626. 435, lo que equivale a una reducción de $430. 411. 957, correspondiente a un 14, 91 % respecto de los $2. 886. 038. 392 informados para abril-junio.\nLas diez órdenes de compra de mayor cuantía ascendieron, en conjunto, a $1. 003. 602. 001, equivalentes al 40, 87 % del total contratado mediante Trato Directo, frente al 31, 44 % del trimestre anterior. Estas órdenes se originaron en cinco tratos directos, cuyas fichas consignan las siguientes causales.\n- Emergencia, urgencia o imprevisto, aplicada a la continuidad de prestaciones asistenciales y a la adquisición de instrumental quirúrgico en el marco del Plan de Alerta Oncológica.\n- Naturaleza de la negociación, por reposición o complementación de servicios o equipamientos accesorios, aplicada a determinaciones y reactivos que deben ser compatibles con el equipamiento de laboratorio utilizado por el Hospital.\nLas tres órdenes de compra de mayor cuantía, por un total de $384. 786. 000, corresponden a servicios médicos para la UPC Adulto, contratados con Servitrauma SpA mediante el Trato Directo ID N. ° 705290-92-FTD26. Las dos órdenes enviadas en julio corresponden a prestaciones efectuadas en mayo y junio de 2026. La orden de mayor monto, por $139. 778. 625, fue enviada el 10 de septiembre y corresponde a servicios prestados en julio. A contar del 1 de agosto de 2026, estas prestaciones se contratan mediante el convenio derivado de la Licitación Pública ID N. ° 705290-51-LP26.\nAsimismo, la décima orden de compra, por $64. 160. 815, corresponde al Trato Directo ID N. ° 705290-186-FTD26, suscrito con Vigilius SpA para la prestación de servicios de enfermería, TENS y auxiliares para atención quirúrgica. La orden fue enviada el 21 de julio y corresponde a prestaciones efectuadas en mayo de 2026. Para estos servicios, el informe anterior ya daba cuenta de la entrada en vigencia de los convenios derivados de las respectivas licitaciones públicas.\nLa cuarta orden de compra de mayor cuantía, por $112. 842. 738, corresponde al Trato Directo ID N. ° 705290-251-FTD26, efectuado con B. Braun Medical SpA para la adquisición de instrumental quirúrgico para el Servicio de Esterilización y Desinfección, en el marco del Plan de Alerta Oncológica. Para esta adquisición se invocó la causal de emergencia, urgencia o imprevisto.\nLa quinta, séptima y octava órdenes de compra, por un total de $280. 161. 636, corresponden al suministro de reactivos de inmunoensayo contratado con Siemens Healthcare Equipos Médicos SpA mediante el Trato Directo ID N. ° 705290-241-FTD26. Las determinaciones requieren reactivos compatibles con los equipos que el Hospital utiliza para efectuarlas. Atendida esa exigencia técnica, el Trato Directo se considera la vía idónea para este suministro, bajo la causal de reposición o complementación de servicios o equipamientos accesorios consignada en la ficha.\nFinalmente, la sexta y novena órdenes de compra, por un total de $161. 650. 813, corresponden a determinaciones para exámenes de biología molecular, contratadas con Tecnigen S. A. Mediante el Trato Directo ID N. ° 705290-242-FTD25. Ambas órdenes se enviaron en septiembre y se vinculan a la ficha de Trato Directo publicada en 2025. El contrato derivado de la Licitación Pública ID N. ° 705290-63-LR24, cuya puesta en marcha se encontraba pendiente por adecuaciones de infraestructura según el informe anterior, inició su ejecución el 1 de septiembre de 2026. Desde esa fecha, las prestaciones de biología molecular se ejecutan mediante el convenio licitado.\nDe las diez órdenes de compra de mayor cuantía emitidas mediante Trato Directo durante el trimestre julio-septiembre de 2026, seis corresponden a prestaciones que actualmente se contratan mediante licitación pública. Se trata de tres órdenes de servicios médicos para la UPC Adulto, una de servicios de enfermería, TENS y auxiliares para atención quirúrgica y dos de determinaciones para exámenes de biología molecular. En conjunto, estas seis órdenes ascendieron a $610. 597. 628, equivalentes al 60, 84 % del monto de las diez órdenes analizadas.\nLa entrada en ejecución de los respectivos convenios permitirá que las nuevas órdenes de compra asociadas a estas prestaciones se registren bajo la modalidad de Licitación Pública. Dado el peso que tuvieron estas contrataciones entre los tratos directos de mayor cuantía, es esperable que la participación del Trato Directo en el gasto total de contratación continúe disminuyendo en los próximos períodos.",
+    "medidas": {
+      "pac": false,
+      "lic": true,
+      "cm": false,
+      "cenabast": false,
+      "cap": true,
+      "venc": true
+    },
+    "med_desc": "",
+    "compromisos": "",
+    "meta_prox": null,
+    "fecha_comp": "",
+    "resp_nombre": "Carolina Castro",
+    "resp_cargo": "Jefe/a de Abastecimiento",
+    "resp_email": "carolina.castroj@redsalud.gob.cl",
+    "obs": "",
+    "estado": "borrador",
+    "usuario": "felix_bulnes",
+    "fecha_ingreso": "2026-11-30T18:37:03",
+    "formato_tipo": {
+      "acciones": [],
+      "avance_anteriores": "",
+      "anteriores": [],
+      "mecanismos": [],
+      "detalle_mecanismo": "",
+      "fecha_reunion": "",
+      "mensual": [
+        {
+          "mes": "Mes 1",
+          "fecha": "",
+          "estado": "Programado",
+          "observacion": ""
+        },
+        {
+          "mes": "Mes 2",
+          "fecha": "",
+          "estado": "Programado",
+          "observacion": ""
+        },
+        {
+          "mes": "Mes 3",
+          "fecha": "",
+          "estado": "Programado",
+          "observacion": ""
+        }
+      ],
+      "por_informar": "Pendiente de revisión",
+      "reclasificaciones": [],
+      "respaldos": []
+    },
+    "formato_version": 2,
+    "bloqueado": false,
+    "bitacora": [
+      {
+        "fecha": "2026-11-30T18:37:03",
+        "usuario": "felix_bulnes",
+        "nombre": "Carolina Castro",
+        "accion": "Guarda borrador",
+        "detalle": "Borrador actualizado por el establecimiento/administrador."
+      }
+    ]
   }
 ]
