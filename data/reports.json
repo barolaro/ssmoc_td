@@ -803,13 +803,13 @@
     },
     "med_desc": "Se esta en marcha blanca de una plataforma llamada SIGA, que ayudara con alertas de contratos según vencimiento.",
     "compromisos": "Comunicar al equipo de contratos el uso del SIGA.",
-    "meta_prox": 16.0,
+    "meta_prox": 16,
     "fecha_comp": "2027-02-28",
     "resp_nombre": "Sergio Monsalves Oporto",
     "resp_cargo": "Jefe/a de Abastecimiento",
     "resp_email": "sergio.monsalves@redsalud.gob.cl",
     "obs": "",
-    "estado": "borrador",
+    "estado": "enviado",
     "usuario": "direccion",
     "fecha_ingreso": "2026-11-30T19:26:03",
     "formato_tipo": {
@@ -898,9 +898,26 @@
         "nombre": "Referente Dir. SSMOCC",
         "accion": "Guarda borrador",
         "detalle": "Borrador actualizado por el establecimiento/administrador."
+      },
+      {
+        "fecha": "2026-11-30T16:38:21-03:00",
+        "usuario": "asistencia_autorizada",
+        "nombre": "Envío interno solicitado por Damiani Retamal González",
+        "accion": "Remite a SSMOCC para revisión con pendientes",
+        "detalle": "Recepción interna del tercer reporte 2026 de la Dirección SSMOCC por solicitud expresa del usuario. Se conservan íntegros los antecedentes ingresados y se registran las observaciones de validación. No constituye envío ni validación final de MINSAL."
       }
     ],
-    "bloqueado": false
+    "bloqueado": true,
+    "habilitado_edicion": false,
+    "fecha_envio": "2026-11-30T16:38:21-03:00",
+    "pendientes_revision": [
+      "Acción 1: indique el plazo como AAAA-MM-DD.",
+      "Acción 2: indique el plazo como AAAA-MM-DD.",
+      "Revise y reclasifique las OC Por Informar antes del envío a MINSAL.",
+      "Programe la reunión técnica de seguimiento.",
+      "Complete mes, fecha, estado y observación en cada control mensual."
+    ],
+    "revision_pendiente": true
   },
   {
     "year": 2026,
@@ -1202,7 +1219,7 @@
     },
     "med_desc": "1. Regularización del pago mediante Resolución Exenta N. º 2814 del 10-09-2026 y OC 1643-1945-SE26 del 10-09-2026. El informe identifica un monto total de $75. 066. 077 para esta OC.\n2. Servicio adjudicado mediante licitación pública ID 1643-65-LP26, Resolución Exenta N. º 2257 del 31-07-2026.\n3. Contratación transitoria de ambulancias y gestiones técnicas y administrativas para recuperar la flota institucional.\nEn su complemento, el Hospital informa revisión de compras recurrentes asociadas a servicios especializados y migración a licitaciones públicas; señala adjudicación de prestaciones de otorrino como ejemplo. Para contratos vigentes informa primera notificación a referentes técnicos 120 días antes del término y reiteraciones cada 30 días, solicitando bases técnicas para licitar.",
     "compromisos": "Continuar las gestiones para recuperar la flota de ambulancias y finalizar el servicio externo de contingencia, conforme al informe. Mantener la migración de servicios especializados a licitaciones públicas y el control anticipado del término de contratos, según complemento del Hospital. Pendientes: fechas concretas del próximo seguimiento y de cumplimiento de la recuperación de flota; confirmar mecanismo real de contratación de Clínica Colonial.",
-    "meta_prox": 16.0,
+    "meta_prox": 16,
     "fecha_comp": "2026-12-31",
     "resp_nombre": "María Andrea Villegas Albarrán",
     "resp_cargo": "Jefa de Abastecimiento",
@@ -1448,7 +1465,7 @@
     },
     "med_desc": "Durante el período se avanzó en el fortalecimiento de la planificación de las contrataciones y en la identificación anticipada de necesidades asociadas a servicios y equipamiento crítico del establecimiento.\nEn este contexto, se realizó la Licitación Pública ID 1532-56-LP26, denominada “MANTENCIONES PREVENTIVAS Y CORRECTIVAS EQUIPOS MÉDICOS”, para lo cual se efectuó un catastro de los equipos médicos de la institución, permitiendo identificar las necesidades de mantención preventiva y correctiva y contar con antecedentes para una mejor planificación de estas contrataciones.\nAsimismo, se dio continuidad a la planificación de prestaciones asistenciales y servicios críticos, mediante el seguimiento de los vencimientos contractuales y las necesidades de continuidad operacional. En particular, respecto del Servicio de Guardias, la Licitación Pública ID 1532-52-LR26 fue declarada desierta, por lo que se inició un nuevo procedimiento de contratación mediante la Licitación ID 1532-71-LR26, la cual se encuentra actualmente en etapa de evaluación.\nRespecto del Trato Directo asociado al mamógrafo digital, este se efectuó en el marco de las facultades extraordinarias conferidas por el artículo 4, numeral 2, del DS N°18 de 2026, del Ministerio de Salud.",
     "compromisos": "Planificación de mantenciones de equipos médicos: continuar coordinando con las unidades técnicas la identificación de necesidades de mantención preventiva y correctiva, considerando el catastro de equipos realizado en el marco de la Licitación Pública ID 1532-56-LP26, con el propósito de anticipar los requerimientos y promover su contratación mediante procedimientos competitivos.\nSeguimiento de vencimientos contractuales: mantener el seguimiento de los contratos asociados a prestaciones asistenciales y servicios críticos, identificando oportunamente las necesidades de contratación y los plazos necesarios para iniciar nuevos procesos.\nContinuidad del Servicio de Guardias: realizar seguimiento a la Licitación Pública ID 1532-71-LR26, actualmente en etapa de evaluación, procurando avanzar oportunamente en las etapas de adjudicación y formalización para asegurar la continuidad del servicio mediante un mecanismo competitivo.\nPlanificación de servicios críticos: reforzar la coordinación con las unidades requirentes y técnicas para anticipar necesidades de contratación, especialmente en aquellos servicios cuya interrupción pueda afectar el funcionamiento del establecimiento.",
-    "meta_prox": 13.0,
+    "meta_prox": 13,
     "fecha_comp": "2027-07-30",
     "resp_nombre": "Eric Cubillo Antúnez",
     "resp_cargo": "Jefe/a de Abastecimiento",
