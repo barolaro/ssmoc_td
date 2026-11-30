@@ -1376,11 +1376,76 @@
     "resp_cargo": "Jefe Unidad de Contratación Pública",
     "resp_email": "juan.aravenac@redsalud.gob.cl",
     "obs": "",
-    "estado": "borrador",
+    "estado": "enviado",
     "usuario": "felix_bulnes",
-    "fecha_ingreso": "2026-11-30T20:16:20",
+    "fecha_ingreso": "2026-11-30T21:47:17",
     "formato_tipo": {
-      "acciones": [],
+      "acciones": [
+        {
+          "causa": "Necesidad de mantener la continuidad de las prestaciones de Radioterapia y Braquiterapia.",
+          "medida": "Se publicó la consulta al mercado ID N.° 705290-29-RFI26.",
+          "compromiso": "Elaborar las bases y publicar la licitación de Radioterapia y Braquiterapia.",
+          "responsable": "Juan Pablo Aravena Cañas",
+          "plazo": "04-12-2026",
+          "avance": "Publicación programada. Elaboración de bases pendiente."
+        },
+        {
+          "causa": "Necesidad de contar con camas de cuidados clínicos básicos para pacientes derivados por el Hospital.",
+          "medida": "Se inició la preparación de las bases.",
+          "compromiso": "Finalizar las bases y publicar la licitación de Residencia Temporal de Cuidados Clínicos Básicos.",
+          "responsable": "Juan Pablo Aravena Cañas",
+          "plazo": "11-12-2026",
+          "avance": "Bases en preparación."
+        },
+        {
+          "causa": "Necesidad de asegurar el suministro de oxígeno para pacientes atendidos en su domicilio.",
+          "medida": "Se asignó la preparación de las bases el 2026-10-26.",
+          "compromiso": "Revisar y Publicar la licitación de Oxigenoterapia Domiciliaria.",
+          "responsable": "Juan Pablo Aravena Cañas",
+          "plazo": "04-12-2026",
+          "avance": "Publicación programada, bases en revisión."
+        },
+        {
+          "causa": "Necesidad de anticipar la contratación de servicios recurrentes.",
+          "medida": "Actualización Plan Anual de Compra de Servicios",
+          "compromiso": "Actualizar el Plan Anual de Compras en materia de contratación de servicios.",
+          "responsable": "Juan Pablo Aravena Cañas",
+          "plazo": "15-12-2026",
+          "avance": "Etapa Final de confección"
+        },
+        {
+          "causa": "Demanda recurrente de exámenes Holter de ritmo",
+          "medida": "Se publicó la Licitación Pública ID N.° 705290-82-LP26 el 2026-11-26.",
+          "compromiso": "Adjudicar la licitación de toma e informe de exámenes Holter de ritmo.",
+          "responsable": "Juan Pablo Aravena Cañas",
+          "plazo": "20-12-2026",
+          "avance": "A la espera de recepción de ofertas"
+        },
+        {
+          "causa": "Riesgo de que los requerimientos de continuidad se presenten cerca del vencimiento de los contratos.",
+          "medida": "La circular se encuentra pendiente de emisión.",
+          "compromiso": "Emitir la circular que establecerá los plazos para solicitar la continuidad de servicios y suministros, así como prórrogas, renovaciones y aumentos de contrato.",
+          "responsable": "Juan Pablo Aravena Cañas",
+          "plazo": "18-12-2026",
+          "avance": "Etapa final de confección"
+        },
+        {
+          "causa": "Riesgo de vencimiento de convenios o ejecución presupuestaria cumplida antes del vencimiento",
+          "medida": "La Unidad cuenta con un dashboard de control de procesos licitatorios que registra los hitos de publicación, cierre de ofertas y adjudicación, asi como tambien de contratos de prestación de servicios.",
+          "compromiso": "Mantener el seguimiento de la vigencia, ejecución y consumo de los contratos para programar oportunamente los nuevos llamados.",
+          "responsable": "Juan Pablo Aravena Cañas",
+          "plazo": "30-12-2026",
+          "avance": "Seguimiento en curso. La fecha corresponde al próximo control mensual."
+        },
+        {
+          "causa": "Necesidad de anticipar la tramitación de los actos sujetos a toma de razón.",
+          "medida": "Se estableció como medida de gestión que, para todos los procesos licitatorios cuyo monto anual estimado supere las 10.000 UTM, se remitirán a la Contraloría General de la República los actos administrativos que correspondan para el trámite de toma de razón.",
+          "compromiso": "Preparar y remitir a toma de razón las bases correspondientes a  licitaciones de Radioterapia y Braquiterapia y de Residencia Temporal de Cuidados Clínicos Básicos.",
+          "responsable": "Juan Pablo Aravena Cañas",
+          "plazo": "20-12-2026",
+          "avance": "Bases de Licitación en etapa final de confección"
+        }
+      ],
       "avance_anteriores": "De las cuatro licitaciones cuya publicación se proyectó para septiembre de 2026, durante ese mes se concretó la correspondiente a los servicios médicos para la Unidad de Hospitalización Domiciliaria, ID N.° 705290-66-LP26, publicada el 15 de septiembre. El proceso fue declarado desierto con posterioridad al cierre del trimestre. El 13 de noviembre se publicó un nuevo llamado, ID N.° 705290-78-LP26, con cierre previsto para el 3 de diciembre de 2026. Se mantiene el compromiso de concluir su tramitación y poner en ejecución el convenio que resulte del proceso.\n\nLa publicación de las licitaciones de Radioterapia y Braquiterapia, Residencia Temporal de Cuidados Clínicos Básicos y Oxigenoterapia Domiciliaria quedó pendiente al cierre de septiembre. En Radioterapia y Braquiterapia se publicó la consulta al mercado ID N.° 705290-29-RFI26 y se encuentra pendiente la elaboración de las bases. En Residencia Temporal de Cuidados Clínicos Básicos resta finalizar las bases. A la fecha de elaboración de este informe, se prevé publicar las tres licitaciones durante la semana del 30 de noviembre de 2026.\n\nEn cuanto a los servicios médicos de anestesiología para cirugías de urgencia, la licitación ID N.° 705290-65-LR26 se publicó el 14 de septiembre y se adjudicó el 3 de noviembre. Se dará seguimiento al proceso hasta el inicio efectivo de las prestaciones bajo el convenio licitado. Asimismo, se continuará revisando la contratación de exámenes ambulatorios recurrentes mediante licitación pública, dando seguimiento a los procesos de endosonografía bronquial, ecotomografía con y sin Doppler y Holter de ritmo.\n\nEn materia de planificación, se compromete actualizar el Plan Anual de Compras, especialmente en lo relativo a la contratación de servicios, y emitir la circular dirigida a los referentes técnicos y administradores de contrato. Ambas medidas se encuentran pendientes a la fecha de elaboración de este informe. La circular establecerá los plazos para solicitar la continuidad de servicios y suministros mediante el Formulario de Licitación Pública, así como las prórrogas, renovaciones y aumentos de contrato que correspondan. Se mantendrá, además, el seguimiento de la vigencia, ejecución y consumo de los contratos para anticipar sus vencimientos y programar oportunamente los nuevos llamados.\n\nDurante el trimestre julio-septiembre de 2026 no se remitieron licitaciones a toma de razón ante la Contraloría General de la República. Para el próximo período se compromete identificar con anticipación los procedimientos que deban someterse a dicho trámite y preparar sus antecedentes para efectuar oportunamente su ingreso.",
       "anteriores": [
         {
@@ -1480,7 +1545,7 @@
           "observacion": "Verificar qué convenios han comenzado a ejecutarse y qué prestaciones continúan contratándose por Trato Directo. Evaluar la evolución del indicador y definir las acciones pendientes."
         }
       ],
-      "por_informar": "Pendiente de revisión",
+      "por_informar": "No existen",
       "reclasificaciones": [],
       "respaldos": []
     },
@@ -1527,9 +1592,20 @@
         "nombre": "Carolina Castro",
         "accion": "Guarda borrador",
         "detalle": "Borrador actualizado por el establecimiento/administrador."
+      },
+      {
+        "fecha": "2026-11-30T21:47:17",
+        "usuario": "felix_bulnes",
+        "nombre": "Carolina Castro",
+        "accion": "Reenvía reporte corregido",
+        "detalle": "Reporte cerrado para edición del establecimiento."
       }
     ],
-    "bloqueado": false
+    "bloqueado": true,
+    "habilitado_edicion": false,
+    "fecha_envio": "2026-11-30T21:47:17",
+    "pendientes_revision": [],
+    "revision_pendiente": false
   },
   {
     "year": 2026,
