@@ -1304,7 +1304,7 @@
       "cap": true,
       "venc": true
     },
-    "med_desc": "",
+    "med_desc": "En cumplimiento de los compromisos asumidos en el informe correspondiente al período abril-junio de 2026, durante el trimestre julio-septiembre se continuó regularizando la contratación de prestaciones que anteriormente se adquirían mediante Trato Directo. Se publicaron 12 licitaciones y se adjudicaron 12. En total, estas acciones abarcaron 19 procesos, cinco de los cuales se publicaron y adjudicaron dentro del mismo trimestre.\nDurante julio se adjudicaron los servicios profesionales para el Programa de Esclerosis Múltiple GES y los servicios de Neurofisiología Clínica, ambos el 2 de julio. Durante el mismo mes se adjudicaron los servicios médicos para Pediatría, el 15 de julio, y para la UPC Adulto, el 22 de julio. También se adjudicaron el transporte para Hospitalización Domiciliaria, el 23 de julio, y los servicios de enfermería, TENS y auxiliares para atención cerrada, el 24 de julio.\nEl 13 de agosto se adjudicaron los servicios médicos para Neurocirugía, las consultas médicas por enfermedades respiratorias pediátricas y los servicios profesionales de apoyo a la gestión clínica y eficiencia hospitalaria de la UGP. A estas adjudicaciones se sumaron los servicios de Imágenes e Intervencionismo Mamario, el 27 de agosto, los servicios de TENS para Esterilización y Desinfección, el 4 de septiembre, y los servicios médicos para Nefrología y Diálisis, el 24 de septiembre.\nEntre los procesos iniciados durante el trimestre se encuentran los servicios de kinesiología de rehabilitación integral, publicados el 15 de julio, y el procedimiento de Endosonografía Bronquial EBUS, publicado el 14 de agosto. Durante septiembre se publicaron, además, las licitaciones de anestesiología para cirugías de urgencia, el día 14, servicios médicos para Hospitalización Domiciliaria, el día 15, y toma e informe de ecotomografías con y sin Doppler, el día 24. En el caso de SEDILE, el primer llamado, publicado el 11 de agosto, fue declarado desierto. El segundo llamado se publicó el 2 de septiembre y se adjudicó el 1 de octubre de 2026.\nEn cuanto a la ejecución de los convenios, el 1 de agosto comenzaron a prestarse los servicios médicos de la UPC Adulto bajo el contrato derivado de la Licitación Pública ID N. ° 705290-51-LP26. Asimismo, el 1 de septiembre se inició la ejecución del convenio de determinaciones para exámenes de biología molecular, derivado de la Licitación Pública ID N. ° 705290-63-LR24. En ambos casos, la entrada en ejecución de los convenios permitió sustituir el Trato Directo para esas prestaciones.\nParalelamente, se mantuvo el registro de las fechas de publicación, cierre de ofertas y adjudicación en la planilla de control de procesos. Este trabajo se complementó con el seguimiento de la vigencia, ejecución y consumo de los contratos de prestación de servicios, con el objeto de anticipar vencimientos y programar oportunamente los nuevos procedimientos de contratación. Las medidas implementadas durante el período son concordantes con la disminución de la participación del Trato Directo en el gasto total de contratación, que pasó de un 22, 86 % durante abril-junio a un 19, 64 % durante julio-septiembre de 2026.",
     "compromisos": "",
     "meta_prox": null,
     "fecha_comp": "",
@@ -1314,7 +1314,7 @@
     "obs": "",
     "estado": "borrador",
     "usuario": "felix_bulnes",
-    "fecha_ingreso": "2026-11-30T18:37:03",
+    "fecha_ingreso": "2026-11-30T18:53:54",
     "formato_tipo": {
       "acciones": [],
       "avance_anteriores": "",
@@ -1347,7 +1347,6 @@
       "respaldos": []
     },
     "formato_version": 2,
-    "bloqueado": false,
     "bitacora": [
       {
         "fecha": "2026-11-30T18:37:03",
@@ -1355,7 +1354,15 @@
         "nombre": "Carolina Castro",
         "accion": "Guarda borrador",
         "detalle": "Borrador actualizado por el establecimiento/administrador."
+      },
+      {
+        "fecha": "2026-11-30T18:53:54",
+        "usuario": "felix_bulnes",
+        "nombre": "Carolina Castro",
+        "accion": "Guarda borrador",
+        "detalle": "Borrador actualizado por el establecimiento/administrador."
       }
-    ]
+    ],
+    "bloqueado": false
   }
 ]
