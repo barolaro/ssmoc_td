@@ -787,12 +787,12 @@
     "pct_2026": 70.56,
     "pct_2025": 13.96,
     "pct_per": 70.56,
-    "monto_td": 0,
-    "n_proc": 0,
+    "monto_td": 1763188305,
+    "n_proc": 83,
     "causas_sel": [
       "Otra causal — especificar en observaciones"
     ],
-    "causas_desc": "Lo mencionado asociado a la falta de control interno, en dicho período no se disponía de una plataforma que anticipara el vencimiento de contratos, también a procesos críticos que han tenido que dar continuidad a servicios mientras se esta en proceso de licitar.",
+    "causas_desc": "1. - Se observa que, hay 2 proveedores (Air Liquide y Oximed) que corresponden a resoluciones ministeriales, estos contratos no son gestionados por nuestra dirección, y representan el 50, 7% del valor total, es decir; $894. 342. 036. -\n2. - Se observan residencias y hogares protegidos, asociados a salud mental, y representan un 34, 3 % del total, es decir; $605. 217. 455. -\n3. - Se observan 2 proveedores, uno de transporte y otro de aseo, que representan el 7, 8% del total, es decir; $139. 094. 873. -. El de transporte ya fue licitado y adjudicado y la licitación de aseo ya se encuentra publicada en Mercado Público.\n4. - Finalmente se observan 9 proveedores con montos menores, que representan el 7% del total, es decir; $124. 533. 940.",
     "medidas": {
       "pac": false,
       "lic": false,
@@ -803,48 +803,87 @@
     },
     "med_desc": "Se esta en marcha blanca de una plataforma llamada SIGA, que ayudara con alertas de contratos según vencimiento.",
     "compromisos": "Comunicar al equipo de contratos el uso del SIGA.",
-    "meta_prox": 16,
-    "fecha_comp": "2026-11-30",
+    "meta_prox": 16.0,
+    "fecha_comp": "2027-02-28",
     "resp_nombre": "Sergio Monsalves Oporto",
     "resp_cargo": "Jefe/a de Abastecimiento",
     "resp_email": "sergio.monsalves@redsalud.gob.cl",
     "obs": "",
     "estado": "borrador",
     "usuario": "direccion",
-    "fecha_ingreso": "2026-11-02T15:45:49",
+    "fecha_ingreso": "2026-11-30T19:26:03",
     "formato_tipo": {
-      "acciones": [],
-      "avance_anteriores": "",
+      "acciones": [
+        {
+          "causa": "Compras Coordinadas",
+          "medida": "No corresponde a medida del SSMOCC",
+          "compromiso": "No aplica",
+          "responsable": "No aplica",
+          "plazo": "No aplica",
+          "avance": "No aplica"
+        },
+        {
+          "causa": "TD por Residencias y Hogar Proregido",
+          "medida": "Se esta buscando de igual manera licitar, hay en proceso",
+          "compromiso": "Licitar",
+          "responsable": "Sergio Monsalves Oporto",
+          "plazo": "Junio 2027",
+          "avance": "Se esta en proceso"
+        }
+      ],
+      "avance_anteriores": "Se está utilizando una plataforma de seguimiento de contratos, llamado SIGA.",
       "anteriores": [],
-      "mecanismos": [],
-      "detalle_mecanismo": "",
+      "mecanismos": [
+        "Licitación"
+      ],
+      "detalle_mecanismo": "Principalmente se esta anticipando a los vencimientos de contratos, a través de plataforma de control SIGA.",
       "fecha_reunion": "",
       "mensual": [
         {
-          "mes": "Mes 1",
-          "fecha": "",
+          "mes": "31/01/2027",
+          "fecha": "31/01/2027",
           "estado": "Programado",
           "observacion": ""
         },
         {
-          "mes": "Mes 2",
-          "fecha": "",
+          "mes": "31/03/2027",
+          "fecha": "31/03/2027",
           "estado": "Programado",
           "observacion": ""
         },
         {
-          "mes": "Mes 3",
-          "fecha": "",
+          "mes": "31/07/2027",
+          "fecha": "31/07/2027",
           "estado": "Programado",
           "observacion": ""
         }
       ],
       "por_informar": "Pendiente de revisión",
-      "reclasificaciones": [],
+      "reclasificaciones": [
+        {
+          "oc": "1288-372-SE26",
+          "mecanismo": "Compras coordinadas",
+          "respaldo": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1288-372-SE26"
+        },
+        {
+          "oc": "1288-498-SE26",
+          "mecanismo": "Compras coordinadas",
+          "respaldo": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1288-498-SE26"
+        },
+        {
+          "oc": "1288-417-SE26",
+          "mecanismo": "Compras coordinadas",
+          "respaldo": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1288-417-SE26"
+        },
+        {
+          "oc": "1288-465-SE26",
+          "mecanismo": "Compras coordinadas",
+          "respaldo": "http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1288-465-SE26"
+        }
+      ],
       "respaldos": []
     },
     "formato_version": 2,
-    "bloqueado": false,
     "bitacora": [
       {
         "fecha": "2026-11-02T15:45:49",
@@ -852,8 +891,16 @@
         "nombre": "Referente Dir. SSMOCC",
         "accion": "Guarda borrador",
         "detalle": "Borrador actualizado por el establecimiento/administrador."
+      },
+      {
+        "fecha": "2026-11-30T19:26:03",
+        "usuario": "direccion",
+        "nombre": "Referente Dir. SSMOCC",
+        "accion": "Guarda borrador",
+        "detalle": "Borrador actualizado por el establecimiento/administrador."
       }
-    ]
+    ],
+    "bloqueado": false
   },
   {
     "year": 2026,
