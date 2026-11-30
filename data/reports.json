@@ -1448,48 +1448,59 @@
     },
     "med_desc": "Durante el período se avanzó en el fortalecimiento de la planificación de las contrataciones y en la identificación anticipada de necesidades asociadas a servicios y equipamiento crítico del establecimiento.\nEn este contexto, se realizó la Licitación Pública ID 1532-56-LP26, denominada “MANTENCIONES PREVENTIVAS Y CORRECTIVAS EQUIPOS MÉDICOS”, para lo cual se efectuó un catastro de los equipos médicos de la institución, permitiendo identificar las necesidades de mantención preventiva y correctiva y contar con antecedentes para una mejor planificación de estas contrataciones.\nAsimismo, se dio continuidad a la planificación de prestaciones asistenciales y servicios críticos, mediante el seguimiento de los vencimientos contractuales y las necesidades de continuidad operacional. En particular, respecto del Servicio de Guardias, la Licitación Pública ID 1532-52-LR26 fue declarada desierta, por lo que se inició un nuevo procedimiento de contratación mediante la Licitación ID 1532-71-LR26, la cual se encuentra actualmente en etapa de evaluación.\nRespecto del Trato Directo asociado al mamógrafo digital, este se efectuó en el marco de las facultades extraordinarias conferidas por el artículo 4, numeral 2, del DS N°18 de 2026, del Ministerio de Salud.",
     "compromisos": "Planificación de mantenciones de equipos médicos: continuar coordinando con las unidades técnicas la identificación de necesidades de mantención preventiva y correctiva, considerando el catastro de equipos realizado en el marco de la Licitación Pública ID 1532-56-LP26, con el propósito de anticipar los requerimientos y promover su contratación mediante procedimientos competitivos.\nSeguimiento de vencimientos contractuales: mantener el seguimiento de los contratos asociados a prestaciones asistenciales y servicios críticos, identificando oportunamente las necesidades de contratación y los plazos necesarios para iniciar nuevos procesos.\nContinuidad del Servicio de Guardias: realizar seguimiento a la Licitación Pública ID 1532-71-LR26, actualmente en etapa de evaluación, procurando avanzar oportunamente en las etapas de adjudicación y formalización para asegurar la continuidad del servicio mediante un mecanismo competitivo.\nPlanificación de servicios críticos: reforzar la coordinación con las unidades requirentes y técnicas para anticipar necesidades de contratación, especialmente en aquellos servicios cuya interrupción pueda afectar el funcionamiento del establecimiento.",
-    "meta_prox": null,
-    "fecha_comp": "",
+    "meta_prox": 13.0,
+    "fecha_comp": "2027-07-30",
     "resp_nombre": "Eric Cubillo Antúnez",
     "resp_cargo": "Jefe/a de Abastecimiento",
     "resp_email": "eric.cubillo@redsalud.gob.cl",
     "obs": "",
     "estado": "borrador",
     "usuario": "crs_allende",
-    "fecha_ingreso": "2026-11-30T19:09:30",
+    "fecha_ingreso": "2026-11-30T19:27:46",
     "formato_tipo": {
-      "acciones": [],
-      "avance_anteriores": "",
+      "acciones": [
+        {
+          "causa": "no contar un convenio de mantenciones vigente",
+          "medida": "Planificación de mantenciones de equipos médicos: continuar coordinando con las unidades técnicas la identificación de necesidades de mantención preventiva y correctiva, considerando el catastro de equipos realizado en el marco de la Licitación Pública ID 1532-56-LP26, con el propósito de anticipar los requerimientos y promover su contratación mediante procedimientos competitivos.",
+          "compromiso": "mantener un convenio vigente",
+          "responsable": "jefe abastecimiento - operaciones",
+          "plazo": "2027/03/30",
+          "avance": "licitacion adjudicada"
+        }
+      ],
+      "avance_anteriores": "no existen compromisos previos\n\n\n",
       "anteriores": [],
-      "mecanismos": [],
-      "detalle_mecanismo": "",
-      "fecha_reunion": "",
+      "mecanismos": [
+        "Licitación",
+        "Convenio Marco"
+      ],
+      "detalle_mecanismo": "se solicitó a operaciones generar un listado con mantenciones que se licito para generar un convenio",
+      "fecha_reunion": "2027-03-31",
       "mensual": [
         {
           "mes": "Mes 1",
-          "fecha": "",
-          "estado": "Programado",
-          "observacion": ""
+          "fecha": "31-07-2026",
+          "estado": "Cumplido",
+          "observacion": "sin observacion"
         },
         {
           "mes": "Mes 2",
-          "fecha": "",
-          "estado": "Programado",
-          "observacion": ""
+          "fecha": "31-08-2026",
+          "estado": "Cumplido",
+          "observacion": "sin observacion"
         },
         {
           "mes": "Mes 3",
-          "fecha": "",
-          "estado": "Programado",
-          "observacion": ""
+          "fecha": "31-09-2026",
+          "estado": "En ejecución",
+          "observacion": "sin observacion"
         }
       ],
-      "por_informar": "Pendiente de revisión",
+      "por_informar": "No existen",
       "reclasificaciones": [],
       "respaldos": []
     },
     "formato_version": 2,
-    "bloqueado": false,
     "bitacora": [
       {
         "fecha": "2026-11-30T19:09:30",
@@ -1497,7 +1508,15 @@
         "nombre": "Eric Cubillo Antúnez",
         "accion": "Guarda borrador",
         "detalle": "Borrador actualizado por el establecimiento/administrador."
+      },
+      {
+        "fecha": "2026-11-30T19:27:46",
+        "usuario": "crs_allende",
+        "nombre": "Eric Cubillo Antúnez",
+        "accion": "Guarda borrador",
+        "detalle": "Borrador actualizado por el establecimiento/administrador."
       }
-    ]
+    ],
+    "bloqueado": false
   }
 ]
