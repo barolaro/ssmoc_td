@@ -1465,7 +1465,7 @@
     },
     "med_desc": "Durante el período se avanzó en el fortalecimiento de la planificación de las contrataciones y en la identificación anticipada de necesidades asociadas a servicios y equipamiento crítico del establecimiento.\nEn este contexto, se realizó la Licitación Pública ID 1532-56-LP26, denominada “MANTENCIONES PREVENTIVAS Y CORRECTIVAS EQUIPOS MÉDICOS”, para lo cual se efectuó un catastro de los equipos médicos de la institución, permitiendo identificar las necesidades de mantención preventiva y correctiva y contar con antecedentes para una mejor planificación de estas contrataciones.\nAsimismo, se dio continuidad a la planificación de prestaciones asistenciales y servicios críticos, mediante el seguimiento de los vencimientos contractuales y las necesidades de continuidad operacional. En particular, respecto del Servicio de Guardias, la Licitación Pública ID 1532-52-LR26 fue declarada desierta, por lo que se inició un nuevo procedimiento de contratación mediante la Licitación ID 1532-71-LR26, la cual se encuentra actualmente en etapa de evaluación.\nRespecto del Trato Directo asociado al mamógrafo digital, este se efectuó en el marco de las facultades extraordinarias conferidas por el artículo 4, numeral 2, del DS N°18 de 2026, del Ministerio de Salud.",
     "compromisos": "Planificación de mantenciones de equipos médicos: continuar coordinando con las unidades técnicas la identificación de necesidades de mantención preventiva y correctiva, considerando el catastro de equipos realizado en el marco de la Licitación Pública ID 1532-56-LP26, con el propósito de anticipar los requerimientos y promover su contratación mediante procedimientos competitivos.\nSeguimiento de vencimientos contractuales: mantener el seguimiento de los contratos asociados a prestaciones asistenciales y servicios críticos, identificando oportunamente las necesidades de contratación y los plazos necesarios para iniciar nuevos procesos.\nContinuidad del Servicio de Guardias: realizar seguimiento a la Licitación Pública ID 1532-71-LR26, actualmente en etapa de evaluación, procurando avanzar oportunamente en las etapas de adjudicación y formalización para asegurar la continuidad del servicio mediante un mecanismo competitivo.\nPlanificación de servicios críticos: reforzar la coordinación con las unidades requirentes y técnicas para anticipar necesidades de contratación, especialmente en aquellos servicios cuya interrupción pueda afectar el funcionamiento del establecimiento.",
-    "meta_prox": 13,
+    "meta_prox": 13.0,
     "fecha_comp": "2027-07-30",
     "resp_nombre": "Eric Cubillo Antúnez",
     "resp_cargo": "Jefe/a de Abastecimiento",
@@ -1473,7 +1473,7 @@
     "obs": "",
     "estado": "borrador",
     "usuario": "crs_allende",
-    "fecha_ingreso": "2026-11-30T19:27:46",
+    "fecha_ingreso": "2026-11-30T19:39:08",
     "formato_tipo": {
       "acciones": [
         {
@@ -1481,7 +1481,7 @@
           "medida": "Planificación de mantenciones de equipos médicos: continuar coordinando con las unidades técnicas la identificación de necesidades de mantención preventiva y correctiva, considerando el catastro de equipos realizado en el marco de la Licitación Pública ID 1532-56-LP26, con el propósito de anticipar los requerimientos y promover su contratación mediante procedimientos competitivos.",
           "compromiso": "mantener un convenio vigente",
           "responsable": "jefe abastecimiento - operaciones",
-          "plazo": "2027/03/30",
+          "plazo": "2029/10/25",
           "avance": "licitacion adjudicada"
         }
       ],
@@ -1514,7 +1514,28 @@
         }
       ],
       "por_informar": "No existen",
-      "reclasificaciones": [],
+      "reclasificaciones": [
+        {
+          "oc": "TD-09/2026 — Reparación de Ambulancia FORD.",
+          "mecanismo": "Causal: Naturaleza de la negociación - Reposición o complementación de servicios o equipamientos accesorios (Art 8 bis letra f) párrafo tercero N°1 de la Ley 19. 886 / Art. 71 N°7 letra a) DS 661). Por tratarse de un servicio que debe ser necesariamente compatible con el vehículo institucional.",
+          "respaldo": "Resolución exenta N°916 de fecha 01 de julio 2026"
+        },
+        {
+          "oc": "TD-10/2026 — Mantenimiento preventivo y correctivo SCAN VIEW.",
+          "mecanismo": "Causal: Naturaleza de la negociación - Reposición o complementación de servicios o equipamientos accesorios (Art 8 bis letra f) párrafo tercero N°1 de la Ley 19. 886 / Art. 71 N°7 letra a) DS 661). Por tratarse de un servicio técnico que debe ser ejecutado por un proveedor autorizado por el fabricante, a fin de asegurar el correcto funcionamiento, la confiabilidad y la continuidad operativa del equipo de rayos X intraoral Vista Scan Mini View.",
+          "respaldo": "Resolución exenta N°967 de fecha 13 de julio 2026"
+        },
+        {
+          "oc": "TD11/2026 Mamógrafo Digital con Tomosintesis marca GE Senographe Pristina DUO 3D.",
+          "mecanismo": "Causal: Emergencia, urgencia o imprevisto (Art 8 bis letra c) de la Ley 19. 886 / Art. 71 N°3 D. S 661). En el marco de las facultades extraordinarias conferidas por el articulo 4 numeral 2 de D. S N°18 de 2026, del Ministerio de Salud.",
+          "respaldo": "Resolución exenta N°1051 de fecha 30 de julio 2026"
+        },
+        {
+          "oc": "TD-12/2026 —Servicio de Vigilancia",
+          "mecanismo": "Causal: Emergencia, urgencia o imprevisto (Art 8 bis letra c) de la Ley 19. 886 / Art. 71 N°3 D. S 661). Contratación de servicio indispensable para el funcionamiento del Establecimiento.",
+          "respaldo": "Causal: Emergencia, urgencia o imprevisto (Art 8 bis letra c) de la Ley 19. 886 / Art. 71 N°3 D. S 661). Contratación de servicio indispensable para el funcionamiento del Establecimiento."
+        }
+      ],
       "respaldos": []
     },
     "formato_version": 2,
@@ -1528,6 +1549,13 @@
       },
       {
         "fecha": "2026-11-30T19:27:46",
+        "usuario": "crs_allende",
+        "nombre": "Eric Cubillo Antúnez",
+        "accion": "Guarda borrador",
+        "detalle": "Borrador actualizado por el establecimiento/administrador."
+      },
+      {
+        "fecha": "2026-11-30T19:39:08",
         "usuario": "crs_allende",
         "nombre": "Eric Cubillo Antúnez",
         "accion": "Guarda borrador",
