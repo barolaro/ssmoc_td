@@ -9,7 +9,7 @@ import unittest
 from unittest.mock import Mock
 
 from docx import Document
-from minsal_formato import completeness, generate_docx, format_tables, rows_from_editor, previous_commitments, submission_issues, record_review_pending
+from minsal_formato import completeness, generate_docx, format_tables, rows_from_editor, previous_commitments, submission_issues, record_review_pending, date_value
 import pandas as pd
 
 
@@ -34,6 +34,50 @@ def fixtures():
 
 
 class FormatoTests(unittest.TestCase):
+    def test_complete_chilean_dates_are_parsed_without_guessing_partial_dates(self):
+        for value in ("2027-01-31", "31/01/2027", "31-01-2027", "2027-01-31T12:30:00-03:00"):
+            self.assertEqual(date_value(value), date(2027, 1, 31))
+        for value in ("No aplica", "Junio 2027", "31/02/2027", "", None, "2027-01-31 otro texto"):
+            self.assertIsNone(date_value(value))
+
+    def test_red_internal_receipt_retains_text_deadlines_and_followup_as_pending(self):
+        est, reports = fixtures()
+        r = deepcopy(reports[0])
+        r["nivel_riesgo"] = "rojo"
+        f = r["formato_tipo"]
+        f["acciones"][0]["plazo"] = "No aplica"
+        second = deepcopy(f["acciones"][0])
+        second["plazo"] = "Junio 2027"
+        f["acciones"].append(second)
+        f["fecha_reunion"] = ""
+        f["mensual"] = [{"mes": "enero 2027", "fecha": "31/01/2027", "estado": "Programado", "observacion": ""}]
+        before = deepcopy(r)
+        blocking, pending = submission_issues(r, est["a"])
+        self.assertEqual(blocking, [])
+        self.assertTrue(any("Acción 1" in issue for issue in pending))
+        self.assertTrue(any("Acción 2" in issue for issue in pending))
+        self.assertTrue(any("reunión técnica" in issue for issue in pending))
+        self.assertTrue(any("control mensual" in issue for issue in pending))
+        self.assertEqual(r, before)
+        self.assertEqual(completeness(r, est["a"]), pending)
+        record_review_pending(r)
+        self.assertTrue(r["revision_pendiente"])
+        self.assertEqual(f["acciones"][0]["plazo"], "No aplica")
+        self.assertEqual(f["acciones"][1]["plazo"], "Junio 2027")
+        self.assertEqual(f["fecha_reunion"], "")
+
+    def test_red_internal_receipt_still_blocks_missing_core_fields_and_invalid_status(self):
+        est, reports = fixtures()
+        r = deepcopy(reports[0])
+        f = r["formato_tipo"]
+        f["acciones"][0]["responsable"] = ""
+        f["acciones"][0]["plazo"] = "Junio 2027"
+        f["mensual"][0]["estado"] = "Estado inválido"
+        blocking, _ = submission_issues(r, est["a"])
+        self.assertTrue(any("responsable" in issue for issue in blocking))
+        self.assertTrue(any("estado válido" in issue for issue in blocking))
+        self.assertTrue(any("AAAA-MM-DD" in issue for issue in blocking))
+
     def test_na_rows_do_not_require_previous_commitment_dates(self):
         est, reports = fixtures()
         r = deepcopy(reports[2])
@@ -173,4 +217,5 @@ class FormatoTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
 

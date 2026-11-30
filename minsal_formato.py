@@ -43,8 +43,15 @@ def text(value):
 
 
 def date_value(value):
+    value = text(value)
+    for pattern in ("%Y-%m-%d", "%d/%m/%Y", "%d-%m-%Y"):
+        try:
+            return datetime.strptime(value, pattern).date()
+        except ValueError:
+            pass
+    # Conserva compatibilidad con marcas de fecha/hora ISO completas.
     try:
-        return date.fromisoformat(text(value)[:10])
+        return datetime.fromisoformat(value).date()
     except ValueError:
         return None
 
@@ -151,12 +158,23 @@ def submission_issues(report, establishment):
     f = report.get("formato_tipo", {})
     deferrable = set()
     for i, action in enumerate(f.get("acciones", []), 1):
-        if not text(action.get("plazo")) and all(text(action.get(key)) for key in ACCIONES if key != "plazo"):
-            deferrable.add(f"Acción {i}: complete plazo comprometido.")
+        if all(text(action.get(key)) for key in ACCIONES if key != "plazo"):
+            if not text(action.get("plazo")):
+                deferrable.add(f"Acción {i}: complete plazo comprometido.")
+            elif not date_value(action.get("plazo")):
+                # Conserva referencias como No aplica o Junio 2027 para revisión,
+                # sin convertirlas en una fecha de cumplimiento ficticia.
+                deferrable.add(f"Acción {i}: indique el plazo como AAAA-MM-DD.")
     if (f.get("por_informar", "Pendiente de revisión") == "Pendiente de revisión"
             and any(text(row.get("oc")) and text(row.get("respaldo"))
                     for row in f.get("reclasificaciones", []))):
         deferrable.add("Revise y reclasifique las OC Por Informar antes del envío a MINSAL.")
+    if establishment.get("nivel") == "rojo":
+        deferrable.update({
+            "Programe la reunión técnica de seguimiento.",
+            "Registre o programe los tres controles mensuales del seguimiento.",
+            "Complete mes, fecha, estado y observación en cada control mensual.",
+        })
     if (establishment.get("nivel") == "amarillo"
             and f.get("seguimiento_reforzado") == "Sí"
             and text(f.get("modalidad_seguimiento"))
@@ -438,4 +456,5 @@ def generate_docx(establishments, reports, year, rid, period, meta, template=Non
     buf = BytesIO()
     doc.save(buf)
     return buf.getvalue(), warnings
+
 

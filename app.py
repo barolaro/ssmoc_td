@@ -1724,6 +1724,8 @@ def pg_mis_reportes():
 
         # Regla institucional: una vez enviado por el establecimiento, queda cerrado.
         # Solo el administrador puede devolverlo a borrador desde “Todos los reportes”.
+        if estado_actual == "enviado" and user.get("rol") == "admin":
+            render_review_status(existing)
         if estado_actual == "enviado" and user.get("rol") != "admin":
             if existing.get("revision_pendiente"):
                 render_review_status(existing)
@@ -2274,4 +2276,5 @@ try:
     
 except PersistenceError as error:
     st.error(str(error))
+
 
