@@ -1314,10 +1314,10 @@
     "obs": "",
     "estado": "borrador",
     "usuario": "felix_bulnes",
-    "fecha_ingreso": "2026-11-30T18:53:54",
+    "fecha_ingreso": "2026-11-30T19:17:53",
     "formato_tipo": {
       "acciones": [],
-      "avance_anteriores": "",
+      "avance_anteriores": "De las cuatro licitaciones cuya publicación se proyectó para septiembre de 2026, durante ese mes se concretó la correspondiente a los servicios médicos para la Unidad de Hospitalización Domiciliaria, ID N.° 705290-66-LP26, publicada el 15 de septiembre. El proceso fue declarado desierto con posterioridad al cierre del trimestre. El 13 de noviembre se publicó un nuevo llamado, ID N.° 705290-78-LP26, con cierre previsto para el 3 de diciembre de 2026. Se mantiene el compromiso de concluir su tramitación y poner en ejecución el convenio que resulte del proceso.\n\nLa publicación de las licitaciones de Radioterapia y Braquiterapia, Residencia Temporal de Cuidados Clínicos Básicos y Oxigenoterapia Domiciliaria quedó pendiente al cierre de septiembre. En Radioterapia y Braquiterapia se publicó la consulta al mercado ID N.° 705290-29-RFI26 y se encuentra pendiente la elaboración de las bases. En Residencia Temporal de Cuidados Clínicos Básicos resta finalizar las bases. A la fecha de elaboración de este informe, se prevé publicar las tres licitaciones durante la semana del 30 de noviembre de 2026.\n\nEn cuanto a los servicios médicos de anestesiología para cirugías de urgencia, la licitación ID N.° 705290-65-LR26 se publicó el 14 de septiembre y se adjudicó el 3 de noviembre. Se dará seguimiento al proceso hasta el inicio efectivo de las prestaciones bajo el convenio licitado. Asimismo, se continuará revisando la contratación de exámenes ambulatorios recurrentes mediante licitación pública, dando seguimiento a los procesos de endosonografía bronquial, ecotomografía con y sin Doppler y Holter de ritmo.\n\nEn materia de planificación, se compromete actualizar el Plan Anual de Compras, especialmente en lo relativo a la contratación de servicios, y emitir la circular dirigida a los referentes técnicos y administradores de contrato. Ambas medidas se encuentran pendientes a la fecha de elaboración de este informe. La circular establecerá los plazos para solicitar la continuidad de servicios y suministros mediante el Formulario de Licitación Pública, así como las prórrogas, renovaciones y aumentos de contrato que correspondan. Se mantendrá, además, el seguimiento de la vigencia, ejecución y consumo de los contratos para anticipar sus vencimientos y programar oportunamente los nuevos llamados.\n\nDurante el trimestre julio-septiembre de 2026 no se remitieron licitaciones a toma de razón ante la Contraloría General de la República. Para el próximo período se compromete identificar con anticipación los procedimientos que deban someterse a dicho trámite y preparar sus antecedentes para efectuar oportunamente su ingreso.",
       "anteriores": [],
       "mecanismos": [],
       "detalle_mecanismo": "",
@@ -1357,6 +1357,13 @@
       },
       {
         "fecha": "2026-11-30T18:53:54",
+        "usuario": "felix_bulnes",
+        "nombre": "Carolina Castro",
+        "accion": "Guarda borrador",
+        "detalle": "Borrador actualizado por el establecimiento/administrador."
+      },
+      {
+        "fecha": "2026-11-30T19:17:53",
         "usuario": "felix_bulnes",
         "nombre": "Carolina Castro",
         "accion": "Guarda borrador",
